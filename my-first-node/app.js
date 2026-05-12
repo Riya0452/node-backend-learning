@@ -1,0 +1,16 @@
+const fs = require("fs")
+fs.writeFileSync("text.txt","hello from node js")
+console.log("hello Riya")
+const http =require("http")
+const server =http.createServer((req,res)=>{
+    res.end("server chal raha hai")
+})
+server.listen(3000,()=>{
+    console.log("server started at http://localhost:3000")
+})
+const math= require("./math")
+console.log(math.add(2,3))
+console.log(math.sub(3,2))
+const color=require("colors")
+console.log("success".green)
+console.log("welcome to the server".blue)
